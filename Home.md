@@ -13,5 +13,5 @@ Welcome to the Matplanlegger---Systemutvikling-Ne-3--Munchies- wiki!
 https://www.youtube.com/watch?v=sP3G2gM0S6g
 Noen små sidenotes: 
 - Konflikten her er veldig overdreven. Ofte er det bare et par endringer som trenger å velges mellom. 
-**- Selvom eksempelet på løsing av merge konflikt er relevant er det mer riktig å merge main inn til sin branch og så lage en ny pull request**.
+- **Selvom eksempelet på løsing av merge konflikt er relevant er det mer riktig å merge main inn til sin branch og så lage en ny pull request**.
 - Endringene hadde kommet bedre frem om jeg hadde laget newlines mellom "koden"
